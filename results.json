@@ -1,6 +1,6 @@
 {
-    "last_updated": "2026-11-30T15:11:03.308822+05:30",
-    "updated_at": "2026-11-30T15:11:03.308822+05:30",
+    "last_updated": "2026-11-30T15:15:55.153253+05:30",
+    "updated_at": "2026-11-30T15:15:55.153253+05:30",
     "games": [
         {
             "game-name": "DELHI BAZAR",
@@ -15,13 +15,6 @@
             "game-link": "https://sattaking-ghaziabad.com/patna-city-satta-king-result-chart.php",
             "yesterday-number": "19",
             "today-number": "28"
-        },
-        {
-            "game-name": "NEW DELHI BAZAR",
-            "game-time": "02:15 PM",
-            "game-link": "https://sattaking-ghaziabad.com/new-delhi-bazar-satta-king-result-chart.php",
-            "yesterday-number": "38",
-            "today-number": "88"
         },
         {
             "game-name": "CHOTU TAJ",
@@ -71,6 +64,13 @@
             "game-link": "https://sattaking-ghaziabad.com/sadar-bazar-satta-king-result-chart.php",
             "yesterday-number": "26",
             "today-number": "XX"
+        },
+        {
+            "game-name": "NEW DELHI BAZAR",
+            "game-time": "02:15 PM",
+            "game-link": "https://sattaking-ghaziabad.com/new-delhi-bazar-satta-king-result-chart.php",
+            "yesterday-number": "38",
+            "today-number": "88"
         },
         {
             "game-name": "JAMNAPAR",
