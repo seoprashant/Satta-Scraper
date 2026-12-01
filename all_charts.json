@@ -1,6 +1,6 @@
 {
-    "last_updated": "2026-12-01T15:16:05.863934+05:30",
-    "updated_at": "2026-12-01T15:16:05.863934+05:30",
+    "last_updated": "2026-12-01T15:21:05.150927+05:30",
+    "updated_at": "2026-12-01T15:21:05.150927+05:30",
     "months": {
         "2025-09": {
             "year": "2025",
@@ -8313,14 +8313,14 @@
                     "PATNA": "XX",
                     "PATNA CITY": "59",
                     "NAGPUR": "XX",
-                    "DELHI BAZAR": "XX",
-                    "TAJ": "XX",
+                    "DELHI BAZAR": "19",
+                    "TAJ": "07",
                     "DELHI DAY": "XX",
                     "KASHIPUR": "XX",
                     "SHALIMAR": "XX",
                     "PUNJAB DAY": "XX",
                     "NEW FARIDABAD": "XX",
-                    "DELHI NOON": "XX"
+                    "DELHI NOON": "76"
                 }
             }
         }
