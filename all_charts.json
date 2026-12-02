@@ -1,6 +1,6 @@
 {
-    "last_updated": "2026-12-02T19:46:27.213748+05:30",
-    "updated_at": "2026-12-02T19:46:27.213748+05:30",
+    "last_updated": "2026-12-02T19:51:15.364457+05:30",
+    "updated_at": "2026-12-02T19:51:15.364457+05:30",
     "months": {
         "2025-09": {
             "year": "2025",
@@ -8311,6 +8311,7 @@
                     "GALI": "06",
                     "SHRI GANESH": "90",
                     "PATNA": "40",
+                    "PATNA CITY": "59",
                     "NAGPUR": "84",
                     "DELHI BAZAR": "19",
                     "TAJ": "07",
@@ -8328,10 +8329,11 @@
                     "GALI": "XX",
                     "SHRI GANESH": "88",
                     "PATNA": "35",
+                    "PATNA CITY": "44",
                     "NAGPUR": "53",
                     "DELHI BAZAR": "65",
                     "TAJ": "54",
-                    "DELHI DAY": "XX",
+                    "DELHI DAY": "49",
                     "KASHIPUR": "97",
                     "SHALIMAR": "47",
                     "PUNJAB DAY": "00",
