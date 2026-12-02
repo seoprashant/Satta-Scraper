@@ -1,6 +1,6 @@
 {
-    "last_updated": "2026-12-02T16:46:17.842196+05:30",
-    "updated_at": "2026-12-02T16:46:17.842196+05:30",
+    "last_updated": "2026-12-02T16:51:03.521610+05:30",
+    "updated_at": "2026-12-02T16:51:03.521610+05:30",
     "months": {
         "2025-09": {
             "year": "2025",
@@ -8315,6 +8315,7 @@
                     "NAGPUR": "84",
                     "DELHI BAZAR": "19",
                     "TAJ": "07",
+                    "DELHI DAY": "84",
                     "KASHIPUR": "89",
                     "SHALIMAR": "02",
                     "PUNJAB DAY": "18",
@@ -8332,6 +8333,7 @@
                     "NAGPUR": "XX",
                     "DELHI BAZAR": "65",
                     "TAJ": "54",
+                    "DELHI DAY": "XX",
                     "KASHIPUR": "97",
                     "SHALIMAR": "XX",
                     "PUNJAB DAY": "XX",
