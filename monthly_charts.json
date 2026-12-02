@@ -1,6 +1,6 @@
 {
-    "last_updated": "2026-12-02T13:25:52.246451+05:30",
-    "updated_at": "2026-12-02T13:25:52.246451+05:30",
+    "last_updated": "2026-12-02T13:31:48.139994+05:30",
+    "updated_at": "2026-12-02T13:31:48.139994+05:30",
     "year": "2026",
     "month": "December",
     "chart": {
@@ -19,7 +19,6 @@
             "KASHIPUR": "89",
             "SHALIMAR": "02",
             "PUNJAB DAY": "18",
-            "NEW FARIDABAD": "25",
             "DELHI NOON": "76"
         },
         "02": {
@@ -37,7 +36,6 @@
             "KASHIPUR": "XX",
             "SHALIMAR": "XX",
             "PUNJAB DAY": "XX",
-            "NEW FARIDABAD": "XX",
             "DELHI NOON": "XX"
         }
     }
