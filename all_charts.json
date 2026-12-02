@@ -1,6 +1,6 @@
 {
-    "last_updated": "2026-12-02T09:32:06.567643+05:30",
-    "updated_at": "2026-12-02T09:32:06.567643+05:30",
+    "last_updated": "2026-12-02T09:44:42.014098+05:30",
+    "updated_at": "2026-12-02T09:44:42.014098+05:30",
     "months": {
         "2025-09": {
             "year": "2025",
@@ -8310,15 +8310,7 @@
                     "FARIDABAD": "18",
                     "GALI": "06",
                     "SHRI GANESH": "90",
-                    "PATNA": "40",
-                    "NAGPUR": "84",
-                    "DELHI BAZAR": "19",
-                    "DELHI DAY": "84",
-                    "KASHIPUR": "89",
-                    "SHALIMAR": "02",
-                    "PUNJAB DAY": "18",
-                    "NEW FARIDABAD": "25",
-                    "DELHI NOON": "76"
+                    "KASHIPUR": "89"
                 },
                 "02": {
                     "DESAWAR": "72",
@@ -8326,15 +8318,7 @@
                     "FARIDABAD": "XX",
                     "GALI": "XX",
                     "SHRI GANESH": "XX",
-                    "PATNA": "XX",
-                    "NAGPUR": "XX",
-                    "DELHI BAZAR": "XX",
-                    "DELHI DAY": "XX",
-                    "KASHIPUR": "XX",
-                    "SHALIMAR": "XX",
-                    "PUNJAB DAY": "XX",
-                    "NEW FARIDABAD": "XX",
-                    "DELHI NOON": "XX"
+                    "KASHIPUR": "XX"
                 }
             }
         }
