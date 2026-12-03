@@ -1,6 +1,6 @@
 {
-    "last_updated": "2026-12-03T21:51:29.504743+05:30",
-    "updated_at": "2026-12-03T21:51:29.504743+05:30",
+    "last_updated": "2026-12-03T21:55:50.982914+05:30",
+    "updated_at": "2026-12-03T21:55:50.982914+05:30",
     "year": "2026",
     "month": "December",
     "chart": {
@@ -11,6 +11,7 @@
             "GALI": "06",
             "SHRI GANESH": "90",
             "PATNA": "40",
+            "PATNA CITY": "59",
             "NAGPUR": "84",
             "DELHI BAZAR": "19",
             "TAJ": "07",
@@ -28,6 +29,7 @@
             "GALI": "98",
             "SHRI GANESH": "88",
             "PATNA": "35",
+            "PATNA CITY": "44",
             "NAGPUR": "53",
             "DELHI BAZAR": "65",
             "TAJ": "54",
@@ -45,6 +47,7 @@
             "GALI": "XX",
             "SHRI GANESH": "88",
             "PATNA": "77",
+            "PATNA CITY": "41",
             "NAGPUR": "47",
             "DELHI BAZAR": "36",
             "TAJ": "18",
