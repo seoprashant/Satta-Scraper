@@ -1,6 +1,6 @@
 {
-    "last_updated": "2026-12-03T17:10:57.774355+05:30",
-    "updated_at": "2026-12-03T17:10:57.774355+05:30",
+    "last_updated": "2026-12-03T17:16:03.621979+05:30",
+    "updated_at": "2026-12-03T17:16:03.621979+05:30",
     "year": "2026",
     "month": "December",
     "chart": {
@@ -54,7 +54,7 @@
             "DELHI DAY": "XX",
             "KASHIPUR": "10",
             "SHALIMAR": "XX",
-            "PUNJAB DAY": "XX",
+            "PUNJAB DAY": "90",
             "NEW FARIDABAD": "XX",
             "DELHI NOON": "27"
         }
