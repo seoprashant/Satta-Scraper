@@ -1,6 +1,6 @@
 {
-    "last_updated": "2026-12-05T22:55:39.440593+05:30",
-    "updated_at": "2026-12-05T22:55:39.440593+05:30",
+    "last_updated": "2026-12-05T23:01:06.316992+05:30",
+    "updated_at": "2026-12-05T23:01:06.316992+05:30",
     "games": [
         {
             "game-name": "GALI",
@@ -8,13 +8,6 @@
             "game-link": "https://sattaking-ghaziabad.com/gali-satta-king-result-chart.php",
             "yesterday-number": "93",
             "today-number": "XX"
-        },
-        {
-            "game-name": "GHAZIABAD",
-            "game-time": "08:30 PM",
-            "game-link": "https://sattaking-ghaziabad.com/ghaziabad-satta-king-result-chart.php",
-            "yesterday-number": "16",
-            "today-number": "26"
         },
         {
             "game-name": "DESAWAR",
@@ -183,6 +176,13 @@
             "game-link": "https://sattaking-ghaziabad.com/hindustan-satta-king-result-chart.php",
             "yesterday-number": "XX",
             "today-number": "XX"
+        },
+        {
+            "game-name": "GHAZIABAD",
+            "game-time": "08:30 PM",
+            "game-link": "https://sattaking-ghaziabad.com/ghaziabad-satta-king-result-chart.php",
+            "yesterday-number": "16",
+            "today-number": "26"
         },
         {
             "game-name": "GHAZIABAD GOLD",
