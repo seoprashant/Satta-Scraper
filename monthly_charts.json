@@ -1,6 +1,6 @@
 {
-    "last_updated": "2026-12-10T22:06:00.369930+05:30",
-    "updated_at": "2026-12-10T22:06:00.369930+05:30",
+    "last_updated": "2026-12-10T22:11:03.407019+05:30",
+    "updated_at": "2026-12-10T22:11:03.407019+05:30",
     "year": "2026",
     "month": "December",
     "chart": {
@@ -168,7 +168,7 @@
         },
         "10": {
             "DESAWAR": "32",
-            "GHAZIABAD": "XX",
+            "GHAZIABAD": "18",
             "FARIDABAD": "26",
             "GALI": "XX",
             "SHRI GANESH": "70",
