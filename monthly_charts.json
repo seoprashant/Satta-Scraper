@@ -1,6 +1,6 @@
 {
-    "last_updated": "2026-12-11T15:46:21.760873+05:30",
-    "updated_at": "2026-12-11T15:46:21.760873+05:30",
+    "last_updated": "2026-12-11T15:51:02.120836+05:30",
+    "updated_at": "2026-12-11T15:51:02.120836+05:30",
     "year": "2026",
     "month": "December",
     "chart": {
@@ -17,6 +17,7 @@
             "TAJ": "07",
             "DELHI DAY": "84",
             "KASHIPUR": "89",
+            "SHALIMAR": "02",
             "PUNJAB DAY": "18",
             "NEW FARIDABAD": "25",
             "DELHI NOON": "76"
@@ -34,6 +35,7 @@
             "TAJ": "54",
             "DELHI DAY": "49",
             "KASHIPUR": "97",
+            "SHALIMAR": "31",
             "PUNJAB DAY": "00",
             "NEW FARIDABAD": "24",
             "DELHI NOON": "48"
@@ -51,6 +53,7 @@
             "TAJ": "18",
             "DELHI DAY": "57",
             "KASHIPUR": "10",
+            "SHALIMAR": "63",
             "PUNJAB DAY": "90",
             "NEW FARIDABAD": "95",
             "DELHI NOON": "27"
@@ -68,6 +71,7 @@
             "TAJ": "52",
             "DELHI DAY": "38",
             "KASHIPUR": "67",
+            "SHALIMAR": "08",
             "PUNJAB DAY": "61",
             "NEW FARIDABAD": "20",
             "DELHI NOON": "19"
@@ -85,6 +89,7 @@
             "TAJ": "84",
             "DELHI DAY": "12",
             "KASHIPUR": "10",
+            "SHALIMAR": "35",
             "PUNJAB DAY": "09",
             "NEW FARIDABAD": "56",
             "DELHI NOON": "82"
@@ -102,6 +107,7 @@
             "TAJ": "05",
             "DELHI DAY": "XX",
             "KASHIPUR": "62",
+            "SHALIMAR": "74",
             "PUNJAB DAY": "14",
             "NEW FARIDABAD": "09",
             "DELHI NOON": "58"
@@ -119,6 +125,7 @@
             "TAJ": "27",
             "DELHI DAY": "26",
             "KASHIPUR": "46",
+            "SHALIMAR": "34",
             "PUNJAB DAY": "92",
             "NEW FARIDABAD": "28",
             "DELHI NOON": "97"
@@ -136,6 +143,7 @@
             "TAJ": "20",
             "DELHI DAY": "19",
             "KASHIPUR": "65",
+            "SHALIMAR": "62",
             "PUNJAB DAY": "31",
             "NEW FARIDABAD": "69",
             "DELHI NOON": "96"
@@ -153,6 +161,7 @@
             "TAJ": "42",
             "DELHI DAY": "90",
             "KASHIPUR": "40",
+            "SHALIMAR": "78",
             "PUNJAB DAY": "40",
             "NEW FARIDABAD": "91",
             "DELHI NOON": "84"
@@ -170,6 +179,7 @@
             "TAJ": "95",
             "DELHI DAY": "63",
             "KASHIPUR": "31",
+            "SHALIMAR": "36",
             "PUNJAB DAY": "89",
             "NEW FARIDABAD": "52",
             "DELHI NOON": "79"
@@ -187,6 +197,7 @@
             "TAJ": "61",
             "DELHI DAY": "XX",
             "KASHIPUR": "XX",
+            "SHALIMAR": "XX",
             "PUNJAB DAY": "XX",
             "NEW FARIDABAD": "XX",
             "DELHI NOON": "83"
