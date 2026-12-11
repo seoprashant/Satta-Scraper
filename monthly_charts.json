@@ -1,6 +1,6 @@
 {
-    "last_updated": "2026-12-11T11:33:18.166500+05:30",
-    "updated_at": "2026-12-11T11:33:18.166500+05:30",
+    "last_updated": "2026-12-11T11:35:53.283508+05:30",
+    "updated_at": "2026-12-11T11:35:53.283508+05:30",
     "year": "2026",
     "month": "December",
     "chart": {
@@ -16,7 +16,11 @@
             "DELHI BAZAR": "19",
             "TAJ": "07",
             "DELHI DAY": "84",
-            "SHALIMAR": "02"
+            "KASHIPUR": "89",
+            "SHALIMAR": "02",
+            "PUNJAB DAY": "18",
+            "NEW FARIDABAD": "25",
+            "DELHI NOON": "76"
         },
         "02": {
             "DESAWAR": "72",
@@ -30,7 +34,11 @@
             "DELHI BAZAR": "65",
             "TAJ": "54",
             "DELHI DAY": "49",
-            "SHALIMAR": "31"
+            "KASHIPUR": "97",
+            "SHALIMAR": "31",
+            "PUNJAB DAY": "00",
+            "NEW FARIDABAD": "24",
+            "DELHI NOON": "48"
         },
         "03": {
             "DESAWAR": "33",
@@ -44,7 +52,11 @@
             "DELHI BAZAR": "36",
             "TAJ": "18",
             "DELHI DAY": "57",
-            "SHALIMAR": "63"
+            "KASHIPUR": "10",
+            "SHALIMAR": "63",
+            "PUNJAB DAY": "90",
+            "NEW FARIDABAD": "95",
+            "DELHI NOON": "27"
         },
         "04": {
             "DESAWAR": "23",
@@ -58,7 +70,11 @@
             "DELHI BAZAR": "21",
             "TAJ": "52",
             "DELHI DAY": "38",
-            "SHALIMAR": "08"
+            "KASHIPUR": "67",
+            "SHALIMAR": "08",
+            "PUNJAB DAY": "61",
+            "NEW FARIDABAD": "20",
+            "DELHI NOON": "19"
         },
         "05": {
             "DESAWAR": "52",
@@ -72,7 +88,11 @@
             "DELHI BAZAR": "28",
             "TAJ": "84",
             "DELHI DAY": "12",
-            "SHALIMAR": "35"
+            "KASHIPUR": "10",
+            "SHALIMAR": "35",
+            "PUNJAB DAY": "09",
+            "NEW FARIDABAD": "56",
+            "DELHI NOON": "82"
         },
         "06": {
             "DESAWAR": "24",
@@ -86,7 +106,11 @@
             "DELHI BAZAR": "09",
             "TAJ": "05",
             "DELHI DAY": "XX",
-            "SHALIMAR": "74"
+            "KASHIPUR": "62",
+            "SHALIMAR": "74",
+            "PUNJAB DAY": "14",
+            "NEW FARIDABAD": "09",
+            "DELHI NOON": "58"
         },
         "07": {
             "DESAWAR": "20",
@@ -100,7 +124,11 @@
             "DELHI BAZAR": "26",
             "TAJ": "27",
             "DELHI DAY": "26",
-            "SHALIMAR": "34"
+            "KASHIPUR": "46",
+            "SHALIMAR": "34",
+            "PUNJAB DAY": "92",
+            "NEW FARIDABAD": "28",
+            "DELHI NOON": "97"
         },
         "08": {
             "DESAWAR": "64",
@@ -114,7 +142,11 @@
             "DELHI BAZAR": "32",
             "TAJ": "20",
             "DELHI DAY": "19",
-            "SHALIMAR": "62"
+            "KASHIPUR": "65",
+            "SHALIMAR": "62",
+            "PUNJAB DAY": "31",
+            "NEW FARIDABAD": "69",
+            "DELHI NOON": "96"
         },
         "09": {
             "DESAWAR": "64",
@@ -128,7 +160,11 @@
             "DELHI BAZAR": "16",
             "TAJ": "42",
             "DELHI DAY": "90",
-            "SHALIMAR": "78"
+            "KASHIPUR": "40",
+            "SHALIMAR": "78",
+            "PUNJAB DAY": "40",
+            "NEW FARIDABAD": "91",
+            "DELHI NOON": "84"
         },
         "10": {
             "DESAWAR": "32",
@@ -142,7 +178,11 @@
             "DELHI BAZAR": "89",
             "TAJ": "95",
             "DELHI DAY": "63",
-            "SHALIMAR": "36"
+            "KASHIPUR": "31",
+            "SHALIMAR": "36",
+            "PUNJAB DAY": "89",
+            "NEW FARIDABAD": "52",
+            "DELHI NOON": "79"
         },
         "11": {
             "DESAWAR": "59",
@@ -156,7 +196,11 @@
             "DELHI BAZAR": "XX",
             "TAJ": "XX",
             "DELHI DAY": "XX",
-            "SHALIMAR": "XX"
+            "KASHIPUR": "XX",
+            "SHALIMAR": "XX",
+            "PUNJAB DAY": "XX",
+            "NEW FARIDABAD": "XX",
+            "DELHI NOON": "XX"
         }
     }
 }
