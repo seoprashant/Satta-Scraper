@@ -1,6 +1,6 @@
 {
-    "last_updated": "2026-12-15T05:16:06.867589+05:30",
-    "updated_at": "2026-12-15T05:16:06.867589+05:30",
+    "last_updated": "2026-12-15T05:20:56.082864+05:30",
+    "updated_at": "2026-12-15T05:20:56.082864+05:30",
     "year": "2026",
     "month": "December",
     "chart": {
@@ -257,7 +257,7 @@
             "DELHI NOON": "76"
         },
         "15": {
-            "DESAWAR": "XX",
+            "DESAWAR": "76",
             "GHAZIABAD": "XX",
             "FARIDABAD": "XX",
             "GALI": "XX",
