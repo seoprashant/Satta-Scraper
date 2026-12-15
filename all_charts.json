@@ -1,6 +1,6 @@
 {
-    "last_updated": "2026-12-15T18:41:06.390835+05:30",
-    "updated_at": "2026-12-15T18:41:06.390835+05:30",
+    "last_updated": "2026-12-15T18:46:57.879018+05:30",
+    "updated_at": "2026-12-15T18:46:57.879018+05:30",
     "months": {
         "2025-09": {
             "year": "2025",
@@ -8318,9 +8318,7 @@
                     "DELHI DAY": "84",
                     "KASHIPUR": "89",
                     "SHALIMAR": "02",
-                    "PUNJAB DAY": "18",
-                    "NEW FARIDABAD": "25",
-                    "DELHI NOON": "76"
+                    "NEW FARIDABAD": "25"
                 },
                 "02": {
                     "DESAWAR": "72",
@@ -8336,9 +8334,7 @@
                     "DELHI DAY": "49",
                     "KASHIPUR": "97",
                     "SHALIMAR": "31",
-                    "PUNJAB DAY": "00",
-                    "NEW FARIDABAD": "24",
-                    "DELHI NOON": "48"
+                    "NEW FARIDABAD": "24"
                 },
                 "03": {
                     "DESAWAR": "33",
@@ -8354,9 +8350,7 @@
                     "DELHI DAY": "57",
                     "KASHIPUR": "10",
                     "SHALIMAR": "63",
-                    "PUNJAB DAY": "90",
-                    "NEW FARIDABAD": "95",
-                    "DELHI NOON": "27"
+                    "NEW FARIDABAD": "95"
                 },
                 "04": {
                     "DESAWAR": "23",
@@ -8372,9 +8366,7 @@
                     "DELHI DAY": "38",
                     "KASHIPUR": "67",
                     "SHALIMAR": "08",
-                    "PUNJAB DAY": "61",
-                    "NEW FARIDABAD": "20",
-                    "DELHI NOON": "19"
+                    "NEW FARIDABAD": "20"
                 },
                 "05": {
                     "DESAWAR": "52",
@@ -8390,9 +8382,7 @@
                     "DELHI DAY": "12",
                     "KASHIPUR": "10",
                     "SHALIMAR": "35",
-                    "PUNJAB DAY": "09",
-                    "NEW FARIDABAD": "56",
-                    "DELHI NOON": "82"
+                    "NEW FARIDABAD": "56"
                 },
                 "06": {
                     "DESAWAR": "24",
@@ -8408,9 +8398,7 @@
                     "DELHI DAY": "XX",
                     "KASHIPUR": "62",
                     "SHALIMAR": "74",
-                    "PUNJAB DAY": "14",
-                    "NEW FARIDABAD": "09",
-                    "DELHI NOON": "58"
+                    "NEW FARIDABAD": "09"
                 },
                 "07": {
                     "DESAWAR": "20",
@@ -8426,9 +8414,7 @@
                     "DELHI DAY": "26",
                     "KASHIPUR": "46",
                     "SHALIMAR": "34",
-                    "PUNJAB DAY": "92",
-                    "NEW FARIDABAD": "28",
-                    "DELHI NOON": "97"
+                    "NEW FARIDABAD": "28"
                 },
                 "08": {
                     "DESAWAR": "64",
@@ -8444,9 +8430,7 @@
                     "DELHI DAY": "19",
                     "KASHIPUR": "65",
                     "SHALIMAR": "62",
-                    "PUNJAB DAY": "31",
-                    "NEW FARIDABAD": "69",
-                    "DELHI NOON": "96"
+                    "NEW FARIDABAD": "69"
                 },
                 "09": {
                     "DESAWAR": "64",
@@ -8462,9 +8446,7 @@
                     "DELHI DAY": "90",
                     "KASHIPUR": "40",
                     "SHALIMAR": "78",
-                    "PUNJAB DAY": "40",
-                    "NEW FARIDABAD": "91",
-                    "DELHI NOON": "84"
+                    "NEW FARIDABAD": "91"
                 },
                 "10": {
                     "DESAWAR": "32",
@@ -8480,9 +8462,7 @@
                     "DELHI DAY": "63",
                     "KASHIPUR": "31",
                     "SHALIMAR": "36",
-                    "PUNJAB DAY": "89",
-                    "NEW FARIDABAD": "52",
-                    "DELHI NOON": "79"
+                    "NEW FARIDABAD": "52"
                 },
                 "11": {
                     "DESAWAR": "59",
@@ -8498,9 +8478,7 @@
                     "DELHI DAY": "51",
                     "KASHIPUR": "49",
                     "SHALIMAR": "71",
-                    "PUNJAB DAY": "41",
-                    "NEW FARIDABAD": "44",
-                    "DELHI NOON": "83"
+                    "NEW FARIDABAD": "44"
                 },
                 "12": {
                     "DESAWAR": "83",
@@ -8516,9 +8494,7 @@
                     "DELHI DAY": "31",
                     "KASHIPUR": "80",
                     "SHALIMAR": "73",
-                    "PUNJAB DAY": "43",
-                    "NEW FARIDABAD": "85",
-                    "DELHI NOON": "34"
+                    "NEW FARIDABAD": "85"
                 },
                 "13": {
                     "DESAWAR": "90",
@@ -8534,9 +8510,7 @@
                     "DELHI DAY": "82",
                     "KASHIPUR": "65",
                     "SHALIMAR": "87",
-                    "PUNJAB DAY": "82",
-                    "NEW FARIDABAD": "10",
-                    "DELHI NOON": "49"
+                    "NEW FARIDABAD": "10"
                 },
                 "14": {
                     "DESAWAR": "18",
@@ -8552,9 +8526,7 @@
                     "DELHI DAY": "40",
                     "KASHIPUR": "29",
                     "SHALIMAR": "53",
-                    "PUNJAB DAY": "67",
-                    "NEW FARIDABAD": "86",
-                    "DELHI NOON": "76"
+                    "NEW FARIDABAD": "86"
                 },
                 "15": {
                     "DESAWAR": "76",
@@ -8570,9 +8542,7 @@
                     "DELHI DAY": "XX",
                     "KASHIPUR": "44",
                     "SHALIMAR": "XX",
-                    "PUNJAB DAY": "16",
-                    "NEW FARIDABAD": "XX",
-                    "DELHI NOON": "49"
+                    "NEW FARIDABAD": "XX"
                 }
             }
         }
