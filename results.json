@@ -1,6 +1,6 @@
 {
-    "last_updated": "2026-12-16T20:55:45.717751+05:30",
-    "updated_at": "2026-12-16T20:55:45.717751+05:30",
+    "last_updated": "2026-12-16T21:01:21.330650+05:30",
+    "updated_at": "2026-12-16T21:01:21.330650+05:30",
     "games": [
         {
             "game-name": "GHAZIABAD",
@@ -8,13 +8,6 @@
             "game-link": "https://sattaking-ghaziabad.com/ghaziabad-satta-king-result-chart.php",
             "yesterday-number": "74",
             "today-number": "XX"
-        },
-        {
-            "game-name": "NEW FARIDABAD",
-            "game-time": "07:00 PM",
-            "game-link": "https://sattaking-ghaziabad.com/new-faridabad-satta-king-result-chart.php",
-            "yesterday-number": "55",
-            "today-number": "25"
         },
         {
             "game-name": "GHAZIABAD GOLD",
@@ -27,6 +20,13 @@
             "game-name": "DELHI CANT",
             "game-time": "09:00 PM",
             "game-link": "https://sattaking-ghaziabad.com/delhi-cant-satta-king-result-chart.php",
+            "yesterday-number": "21",
+            "today-number": "28"
+        },
+        {
+            "game-name": "GALI",
+            "game-time": "11:15 PM",
+            "game-link": "https://sattaking-ghaziabad.com/gali-satta-king-result-chart.php",
             "yesterday-number": "21",
             "today-number": "XX"
         },
@@ -136,6 +136,13 @@
             "today-number": "39"
         },
         {
+            "game-name": "NEW FARIDABAD",
+            "game-time": "07:00 PM",
+            "game-link": "https://sattaking-ghaziabad.com/new-faridabad-satta-king-result-chart.php",
+            "yesterday-number": "55",
+            "today-number": "25"
+        },
+        {
             "game-name": "NAGPUR",
             "game-time": "07:00 PM",
             "game-link": "https://sattaking-ghaziabad.com/nagpur-satta-king-result-chart.php",
@@ -162,13 +169,6 @@
             "game-link": "https://sattaking-ghaziabad.com/faridabad-gold-satta-king-result-chart.php",
             "yesterday-number": "17",
             "today-number": "75"
-        },
-        {
-            "game-name": "GALI",
-            "game-time": "11:15 PM",
-            "game-link": "https://sattaking-ghaziabad.com/gali-satta-king-result-chart.php",
-            "yesterday-number": "21",
-            "today-number": "XX"
         }
     ]
 }
