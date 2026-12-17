@@ -1,6 +1,6 @@
 {
-    "last_updated": "2026-12-17T23:55:51.914545+05:30",
-    "updated_at": "2026-12-17T23:55:51.914545+05:30",
+    "last_updated": "2026-12-18T00:01:26.272916+05:30",
+    "updated_at": "2026-12-18T00:01:26.272916+05:30",
     "months": {
         "2025-09": {
             "year": "2025",
@@ -8609,6 +8609,24 @@
                     "PUNJAB DAY": "45",
                     "NEW FARIDABAD": "50",
                     "DELHI NOON": "06"
+                },
+                "18": {
+                    "DESAWAR": "XX",
+                    "GHAZIABAD": "XX",
+                    "FARIDABAD": "XX",
+                    "GALI": "XX",
+                    "SHRI GANESH": "XX",
+                    "PATNA": "XX",
+                    "PATNA CITY": "XX",
+                    "NAGPUR": "XX",
+                    "DELHI BAZAR": "XX",
+                    "TAJ": "XX",
+                    "DELHI DAY": "XX",
+                    "KASHIPUR": "XX",
+                    "SHALIMAR": "XX",
+                    "PUNJAB DAY": "XX",
+                    "NEW FARIDABAD": "XX",
+                    "DELHI NOON": "XX"
                 }
             }
         }
