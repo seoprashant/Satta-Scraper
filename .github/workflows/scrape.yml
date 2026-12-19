@@ -5,6 +5,11 @@ on:
     - cron: '*/15 * * * *'
   workflow_dispatch:
 
+# One run at a time: overlapping runs used to reject each other's push.
+concurrency:
+  group: scraper
+  cancel-in-progress: false
+
 jobs:
   scrape-and-commit:
     runs-on: ubuntu-latest
@@ -62,7 +67,14 @@ jobs:
             COMMIT_MSG="Auto-update: results=${UPDATED_RESULTS:-unknown} charts=${UPDATED_CHARTS:-unknown} src_results=${SOURCE_RESULTS:-unknown} src_charts=${SOURCE_CHARTS:-unknown} [skip ci]"
             echo "Committing: $COMMIT_MSG"
             git commit -m "$COMMIT_MSG"
-            git push
+            # Retry the push; rebase onto anything pushed meanwhile (our fresh data wins on conflict).
+            pushed=0
+            for i in 1 2 3; do
+              if git push; then pushed=1; break; fi
+              sleep 5
+              git pull --rebase -X theirs origin master || { git rebase --abort; sleep 5; }
+            done
+            [ "$pushed" = 1 ] || { echo 'push failed after 3 tries'; exit 1; }
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
