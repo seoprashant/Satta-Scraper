@@ -1,6 +1,6 @@
 {
-    "last_updated": "2026-12-24T20:41:26.628140+05:30",
-    "updated_at": "2026-12-24T20:41:26.628140+05:30",
+    "last_updated": "2026-12-24T20:46:03.516526+05:30",
+    "updated_at": "2026-12-24T20:46:03.516526+05:30",
     "year": "2026",
     "month": "December",
     "chart": {
@@ -14,10 +14,12 @@
             "PATNA CITY": "59",
             "NAGPUR": "84",
             "DELHI BAZAR": "19",
+            "TAJ": "07",
             "DELHI DAY": "84",
             "KASHIPUR": "89",
             "SHALIMAR": "02",
             "PUNJAB DAY": "18",
+            "NEW FARIDABAD": "25",
             "DELHI NOON": "76"
         },
         "02": {
@@ -30,10 +32,12 @@
             "PATNA CITY": "44",
             "NAGPUR": "53",
             "DELHI BAZAR": "65",
+            "TAJ": "54",
             "DELHI DAY": "49",
             "KASHIPUR": "97",
             "SHALIMAR": "31",
             "PUNJAB DAY": "00",
+            "NEW FARIDABAD": "24",
             "DELHI NOON": "48"
         },
         "03": {
@@ -46,10 +50,12 @@
             "PATNA CITY": "41",
             "NAGPUR": "47",
             "DELHI BAZAR": "36",
+            "TAJ": "18",
             "DELHI DAY": "57",
             "KASHIPUR": "10",
             "SHALIMAR": "63",
             "PUNJAB DAY": "90",
+            "NEW FARIDABAD": "95",
             "DELHI NOON": "27"
         },
         "04": {
@@ -62,10 +68,12 @@
             "PATNA CITY": "41",
             "NAGPUR": "54",
             "DELHI BAZAR": "21",
+            "TAJ": "52",
             "DELHI DAY": "38",
             "KASHIPUR": "67",
             "SHALIMAR": "08",
             "PUNJAB DAY": "61",
+            "NEW FARIDABAD": "20",
             "DELHI NOON": "19"
         },
         "05": {
@@ -78,10 +86,12 @@
             "PATNA CITY": "10",
             "NAGPUR": "59",
             "DELHI BAZAR": "28",
+            "TAJ": "84",
             "DELHI DAY": "12",
             "KASHIPUR": "10",
             "SHALIMAR": "35",
             "PUNJAB DAY": "09",
+            "NEW FARIDABAD": "56",
             "DELHI NOON": "82"
         },
         "06": {
@@ -94,10 +104,12 @@
             "PATNA CITY": "27",
             "NAGPUR": "85",
             "DELHI BAZAR": "09",
+            "TAJ": "05",
             "DELHI DAY": "XX",
             "KASHIPUR": "62",
             "SHALIMAR": "74",
             "PUNJAB DAY": "14",
+            "NEW FARIDABAD": "09",
             "DELHI NOON": "58"
         },
         "07": {
@@ -110,10 +122,12 @@
             "PATNA CITY": "79",
             "NAGPUR": "50",
             "DELHI BAZAR": "26",
+            "TAJ": "27",
             "DELHI DAY": "26",
             "KASHIPUR": "46",
             "SHALIMAR": "34",
             "PUNJAB DAY": "92",
+            "NEW FARIDABAD": "28",
             "DELHI NOON": "97"
         },
         "08": {
@@ -126,10 +140,12 @@
             "PATNA CITY": "31",
             "NAGPUR": "76",
             "DELHI BAZAR": "32",
+            "TAJ": "20",
             "DELHI DAY": "19",
             "KASHIPUR": "65",
             "SHALIMAR": "62",
             "PUNJAB DAY": "31",
+            "NEW FARIDABAD": "69",
             "DELHI NOON": "96"
         },
         "09": {
@@ -142,10 +158,12 @@
             "PATNA CITY": "52",
             "NAGPUR": "13",
             "DELHI BAZAR": "16",
+            "TAJ": "42",
             "DELHI DAY": "90",
             "KASHIPUR": "40",
             "SHALIMAR": "78",
             "PUNJAB DAY": "40",
+            "NEW FARIDABAD": "91",
             "DELHI NOON": "84"
         },
         "10": {
@@ -158,10 +176,12 @@
             "PATNA CITY": "32",
             "NAGPUR": "23",
             "DELHI BAZAR": "89",
+            "TAJ": "95",
             "DELHI DAY": "63",
             "KASHIPUR": "31",
             "SHALIMAR": "36",
             "PUNJAB DAY": "89",
+            "NEW FARIDABAD": "52",
             "DELHI NOON": "79"
         },
         "11": {
@@ -174,10 +194,12 @@
             "PATNA CITY": "57",
             "NAGPUR": "73",
             "DELHI BAZAR": "04",
+            "TAJ": "61",
             "DELHI DAY": "51",
             "KASHIPUR": "49",
             "SHALIMAR": "71",
             "PUNJAB DAY": "41",
+            "NEW FARIDABAD": "44",
             "DELHI NOON": "83"
         },
         "12": {
@@ -190,10 +212,12 @@
             "PATNA CITY": "44",
             "NAGPUR": "34",
             "DELHI BAZAR": "49",
+            "TAJ": "29",
             "DELHI DAY": "31",
             "KASHIPUR": "80",
             "SHALIMAR": "73",
             "PUNJAB DAY": "43",
+            "NEW FARIDABAD": "85",
             "DELHI NOON": "34"
         },
         "13": {
@@ -206,10 +230,12 @@
             "PATNA CITY": "90",
             "NAGPUR": "61",
             "DELHI BAZAR": "83",
+            "TAJ": "48",
             "DELHI DAY": "82",
             "KASHIPUR": "65",
             "SHALIMAR": "87",
             "PUNJAB DAY": "82",
+            "NEW FARIDABAD": "10",
             "DELHI NOON": "49"
         },
         "14": {
@@ -222,10 +248,12 @@
             "PATNA CITY": "55",
             "NAGPUR": "21",
             "DELHI BAZAR": "60",
+            "TAJ": "97",
             "DELHI DAY": "40",
             "KASHIPUR": "29",
             "SHALIMAR": "53",
             "PUNJAB DAY": "67",
+            "NEW FARIDABAD": "86",
             "DELHI NOON": "76"
         },
         "15": {
@@ -238,10 +266,12 @@
             "PATNA CITY": "12",
             "NAGPUR": "18",
             "DELHI BAZAR": "90",
+            "TAJ": "40",
             "DELHI DAY": "07",
             "KASHIPUR": "44",
             "SHALIMAR": "17",
             "PUNJAB DAY": "16",
+            "NEW FARIDABAD": "55",
             "DELHI NOON": "49"
         },
         "16": {
@@ -254,10 +284,12 @@
             "PATNA CITY": "95",
             "NAGPUR": "99",
             "DELHI BAZAR": "46",
+            "TAJ": "50",
             "DELHI DAY": "20",
             "KASHIPUR": "13",
             "SHALIMAR": "92",
             "PUNJAB DAY": "01",
+            "NEW FARIDABAD": "25",
             "DELHI NOON": "18"
         },
         "17": {
@@ -270,10 +302,12 @@
             "PATNA CITY": "17",
             "NAGPUR": "11",
             "DELHI BAZAR": "83",
+            "TAJ": "63",
             "DELHI DAY": "38",
             "KASHIPUR": "38",
             "SHALIMAR": "81",
             "PUNJAB DAY": "45",
+            "NEW FARIDABAD": "50",
             "DELHI NOON": "06"
         },
         "18": {
@@ -286,10 +320,12 @@
             "PATNA CITY": "85",
             "NAGPUR": "50",
             "DELHI BAZAR": "95",
+            "TAJ": "38",
             "DELHI DAY": "58",
             "KASHIPUR": "13",
             "SHALIMAR": "82",
             "PUNJAB DAY": "14",
+            "NEW FARIDABAD": "89",
             "DELHI NOON": "48"
         },
         "19": {
@@ -302,10 +338,12 @@
             "PATNA CITY": "31",
             "NAGPUR": "44",
             "DELHI BAZAR": "97",
+            "TAJ": "64",
             "DELHI DAY": "69",
             "KASHIPUR": "82",
             "SHALIMAR": "07",
             "PUNJAB DAY": "60",
+            "NEW FARIDABAD": "57",
             "DELHI NOON": "18"
         },
         "20": {
@@ -318,10 +356,12 @@
             "PATNA CITY": "49",
             "NAGPUR": "86",
             "DELHI BAZAR": "05",
+            "TAJ": "18",
             "DELHI DAY": "67",
             "KASHIPUR": "62",
             "SHALIMAR": "35",
             "PUNJAB DAY": "73",
+            "NEW FARIDABAD": "16",
             "DELHI NOON": "12"
         },
         "21": {
@@ -334,10 +374,12 @@
             "PATNA CITY": "62",
             "NAGPUR": "77",
             "DELHI BAZAR": "10",
+            "TAJ": "35",
             "DELHI DAY": "84",
             "KASHIPUR": "07",
             "SHALIMAR": "64",
             "PUNJAB DAY": "20",
+            "NEW FARIDABAD": "30",
             "DELHI NOON": "05"
         },
         "22": {
@@ -350,10 +392,12 @@
             "PATNA CITY": "85",
             "NAGPUR": "13",
             "DELHI BAZAR": "36",
+            "TAJ": "71",
             "DELHI DAY": "05",
             "KASHIPUR": "05",
             "SHALIMAR": "27",
             "PUNJAB DAY": "24",
+            "NEW FARIDABAD": "76",
             "DELHI NOON": "37"
         },
         "23": {
@@ -366,10 +410,12 @@
             "PATNA CITY": "34",
             "NAGPUR": "78",
             "DELHI BAZAR": "15",
+            "TAJ": "85",
             "DELHI DAY": "91",
             "KASHIPUR": "19",
             "SHALIMAR": "05",
             "PUNJAB DAY": "63",
+            "NEW FARIDABAD": "84",
             "DELHI NOON": "71"
         },
         "24": {
@@ -382,10 +428,12 @@
             "PATNA CITY": "98",
             "NAGPUR": "48",
             "DELHI BAZAR": "07",
+            "TAJ": "41",
             "DELHI DAY": "54",
             "KASHIPUR": "03",
             "SHALIMAR": "14",
             "PUNJAB DAY": "46",
+            "NEW FARIDABAD": "33",
             "DELHI NOON": "51"
         }
     }
