@@ -1,35 +1,7 @@
 {
-    "last_updated": "2026-12-24T15:31:30.710314+05:30",
-    "updated_at": "2026-12-24T15:31:30.710314+05:30",
+    "last_updated": "2026-12-24T16:01:18.847614+05:30",
+    "updated_at": "2026-12-24T16:01:18.847614+05:30",
     "games": [
-        {
-            "game-name": "DELHI BAZAR",
-            "game-time": "03:00 PM",
-            "game-link": "https://sattaking-ghaziabad.com/delhi-bazar-satta-king-result-chart.php",
-            "yesterday-number": "15",
-            "today-number": "07"
-        },
-        {
-            "game-name": "CHOTU TAJ",
-            "game-time": "02:50 PM",
-            "game-link": "https://sattaking-ghaziabad.com/chotu-taj-satta-king-result-chart.php",
-            "yesterday-number": "47",
-            "today-number": "63"
-        },
-        {
-            "game-name": "DELHI NOON",
-            "game-time": "03:00 PM",
-            "game-link": "https://sattaking-ghaziabad.com/delhi-noon-satta-king-result-chart.php",
-            "yesterday-number": "71",
-            "today-number": "51"
-        },
-        {
-            "game-name": "TAJ",
-            "game-time": "03:00 PM",
-            "game-link": "https://sattaking-ghaziabad.com/taj-satta-king-result-chart.php",
-            "yesterday-number": "85",
-            "today-number": "41"
-        },
         {
             "game-name": "SUPER SAVERA",
             "game-time": "04:00 PM",
@@ -42,6 +14,34 @@
             "game-time": "04:25 PM",
             "game-link": "https://sattaking-ghaziabad.com/kashipur-satta-king-result-chart.php",
             "yesterday-number": "19",
+            "today-number": "XX"
+        },
+        {
+            "game-name": "SHRI GANESH",
+            "game-time": "04:30 PM",
+            "game-link": "https://sattaking-ghaziabad.com/shri-ganesh-satta-king-result-chart.php",
+            "yesterday-number": "41",
+            "today-number": "XX"
+        },
+        {
+            "game-name": "PATNA",
+            "game-time": "04:40 PM",
+            "game-link": "https://sattaking-ghaziabad.com/patna-satta-king-result-chart.php",
+            "yesterday-number": "33",
+            "today-number": "XX"
+        },
+        {
+            "game-name": "PUNJAB DAY",
+            "game-time": "05:05 PM",
+            "game-link": "https://sattaking-ghaziabad.com/punjab-day-satta-king-result-chart.php",
+            "yesterday-number": "63",
+            "today-number": "XX"
+        },
+        {
+            "game-name": "FARIDABAD",
+            "game-time": "06:00 PM",
+            "game-link": "https://sattaking-ghaziabad.com/faridabad-satta-king-result-chart.php",
+            "yesterday-number": "22",
             "today-number": "XX"
         },
         {
@@ -80,32 +80,32 @@
             "today-number": "93"
         },
         {
-            "game-name": "SHRI GANESH",
-            "game-time": "04:30 PM",
-            "game-link": "https://sattaking-ghaziabad.com/shri-ganesh-satta-king-result-chart.php",
-            "yesterday-number": "41",
-            "today-number": "XX"
+            "game-name": "CHOTU TAJ",
+            "game-time": "02:50 PM",
+            "game-link": "https://sattaking-ghaziabad.com/chotu-taj-satta-king-result-chart.php",
+            "yesterday-number": "47",
+            "today-number": "63"
         },
         {
-            "game-name": "PATNA",
-            "game-time": "04:40 PM",
-            "game-link": "https://sattaking-ghaziabad.com/patna-satta-king-result-chart.php",
-            "yesterday-number": "33",
-            "today-number": "XX"
+            "game-name": "DELHI BAZAR",
+            "game-time": "03:00 PM",
+            "game-link": "https://sattaking-ghaziabad.com/delhi-bazar-satta-king-result-chart.php",
+            "yesterday-number": "15",
+            "today-number": "07"
         },
         {
-            "game-name": "PUNJAB DAY",
-            "game-time": "05:05 PM",
-            "game-link": "https://sattaking-ghaziabad.com/punjab-day-satta-king-result-chart.php",
-            "yesterday-number": "63",
-            "today-number": "XX"
+            "game-name": "DELHI NOON",
+            "game-time": "03:00 PM",
+            "game-link": "https://sattaking-ghaziabad.com/delhi-noon-satta-king-result-chart.php",
+            "yesterday-number": "71",
+            "today-number": "51"
         },
         {
-            "game-name": "FARIDABAD",
-            "game-time": "06:00 PM",
-            "game-link": "https://sattaking-ghaziabad.com/faridabad-satta-king-result-chart.php",
-            "yesterday-number": "22",
-            "today-number": "XX"
+            "game-name": "TAJ",
+            "game-time": "03:00 PM",
+            "game-link": "https://sattaking-ghaziabad.com/taj-satta-king-result-chart.php",
+            "yesterday-number": "85",
+            "today-number": "41"
         },
         {
             "game-name": "NEW FARIDABAD",
