@@ -1,13 +1,13 @@
 {
-    "last_updated": "2027-01-01T18:16:01.318339+05:30",
-    "updated_at": "2027-01-01T18:16:01.318339+05:30",
+    "last_updated": "2027-01-01T18:20:52.701591+05:30",
+    "updated_at": "2027-01-01T18:20:52.701591+05:30",
     "year": "2027",
     "month": "January",
     "chart": {
         "01": {
             "DESAWAR": "XX",
             "GHAZIABAD": "XX",
-            "FARIDABAD": "XX",
+            "FARIDABAD": "95",
             "GALI": "XX",
             "SHRI GANESH": "86",
             "PATNA": "56",
