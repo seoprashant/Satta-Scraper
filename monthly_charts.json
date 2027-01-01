@@ -1,6 +1,6 @@
 {
-    "last_updated": "2027-01-01T15:35:46.181891+05:30",
-    "updated_at": "2027-01-01T15:35:46.181891+05:30",
+    "last_updated": "2027-01-01T15:41:01.027677+05:30",
+    "updated_at": "2027-01-01T15:41:01.027677+05:30",
     "year": "2027",
     "month": "January",
     "chart": {
@@ -20,7 +20,7 @@
             "SHALIMAR": "XX",
             "PUNJAB DAY": "XX",
             "NEW FARIDABAD": "XX",
-            "DELHI NOON": "XX"
+            "DELHI NOON": "40"
         }
     }
 }
